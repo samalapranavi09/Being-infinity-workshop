@@ -14,6 +14,21 @@
 #card button{
     width:70%;
     border-radius:10px;
-    padding:4px;
-    
+    padding:4px;   
+}
+
+#navbar {
+    border-style:solid;
+    text-align:center;
+    background-color:burlywood;
+    margin-bottom:3%;
+    padding:10px;
+}
+
+#navbar a{
+    padding:10px;
+    text-decoration:none;
+    color:arkgoldenrod}
+body{
+    margin:0px;
 }
